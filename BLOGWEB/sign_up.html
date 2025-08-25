@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+      color:#f5f5f5;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+
+    .card {
+      background: rgba(30,30,40,0.9);
+      padding:25px;
+      border-radius:15px;
+      width: 400px;
+      height: 400px;
+      margin:20px auto;
+      box-shadow:0 8px 25px rgba(0,0,0,0.6);
+      backdrop-filter:blur(10px);
+      display:flex;
+      flex-direction:column;
+      gap:15px;
+    }
+
+    h2 { 
+      color:#ffcc70; 
+      text-align:center; 
+      font-weight:600; 
+      margin-bottom:10px; 
+    }
+
+    input {
+      width:100%;
+      padding:12px;
+      border-radius:8px;
+      border:1px solid #444;
+      background:#1e1e2e;
+      color:#f5f5f5;
+      font-size:15px;
+    }
+    input:focus {
+      outline:none;
+      border:1px solid #ffcc70;
+      box-shadow:0 0 6px #ffcc70;
+    }
+
+    button {
+      width:100%;
+      padding:12px;
+      border-radius:8px;
+      border:none;
+      font-size:15px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+    .btn { background:#444; color:#fff; }
+    .btn:hover { background:#666; }
+    .btn.primary {
+      background: linear-gradient(135deg,#ff512f,#dd2476);
+      font-weight:bold;
+    }
+    .btn.primary:hover {
+      background: linear-gradient(135deg,#dd2476,#ff512f);
+    }
+
+    .muted {
+      font-size:0.9rem;
+      color:#aaa;
+      text-align:center;
+      margin-top:10px;
+    }
+    a { color:#ffcc70; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <main class="auth">
+    <div class="card">
+      <h2>Sign Up</h2>
+      <input id="su-name" placeholder="Full name" />
+      <input id="su-email" placeholder="Email" type="email" />
+      <input id="su-pass" placeholder="Password" type="password" />
+      <button id="signupBtn" class="btn primary">Create Account</button>
+      <p class="muted">
+        Already have an account? <a href="sign_in.html">Sign in</a>
+      </p>
+    </div>
+  </main>
+  <script src="bloguniversal.js"></script>
+</body>
+</html>
